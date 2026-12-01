@@ -1,5 +1,10 @@
 public class thirdDemoclass{
 
+public static void main(){
+
+
+}
+
 
 
 }

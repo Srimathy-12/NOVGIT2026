@@ -3,4 +3,11 @@ public class thirdDemoclass{
 public static int m(){
 }
 
+public static void main(){
+
+
+}
+
+
+
 }

@@ -1,5 +1,6 @@
 public class thirdDemoclass{
 
-
+public static int m(){
+}
 
 }
